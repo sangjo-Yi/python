@@ -1,0 +1,28 @@
+class의 던더 메서드
+
+던더        자동 호출되는 상황
+__init__    객체 생성할 때
+__repr__    print() 할 때
+__eq__      == 비교할 때
+__len__     len() 호출
+__str__     str() 변환
+__add__     + 연산할 때
+
+@: 데코레이터
+---
+@dataclass
+class Product:
+    name: str
+    price: int
+    stock: int
+---
+class Product:
+    name: str
+    price: int
+    stock: int
+
+    def __init__(self, name, price, stock): ...
+    def __repr__(self): ...
+    def __eq__(self, other): ...
+---
+위 둘은 완전히 같은 것임
